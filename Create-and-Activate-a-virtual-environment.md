@@ -4,6 +4,7 @@ python3 -m venv venv
 
 # Activate:
 PS> venv\Scripts\Activate.ps1
+
 source venv/bin/activate
 
 # Deactivate:
