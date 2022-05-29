@@ -1,7 +1,10 @@
-# Create:                                                 # Activate:
+# Create:                                                
+PS> python -m venv venv                                  
+python3 -m venv venv                                      
 
-PS> python -m venv venv                                   PS> venv\Scripts\Activate.ps1
-python3 -m venv venv                                      source venv/bin/activate
+# Activate:
+PS> venv\Scripts\Activate.ps1
+source venv/bin/activate
 
 # Deactivate:
 (venv) PS> deactivate
