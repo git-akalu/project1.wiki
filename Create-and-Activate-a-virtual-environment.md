@@ -27,5 +27,6 @@ However, most operating systems implement Python’s site-packages setting so th
 
 You can check the paths using sysconfig:"
 
+
 Python, R., 2022. Python Virtual Environments: A Primer – RealPython. [online] Realpython.com. Available at: <https://realpython.com/python-virtual-environments-a-primer/> [Accessed 29 May 2022].
 
