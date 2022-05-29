@@ -1,5 +1,5 @@
 # Create:                                                
-PS> python -m venv _venv_           __       ( _venv_  you can name it any)     
+PS> python -m venv _venv_                  ( _venv_  you can name it any)     
 
 $ python3 -m venv venv                                      
 
